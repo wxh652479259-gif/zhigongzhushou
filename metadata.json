@@ -1,0 +1,5 @@
+{
+  "name": "智工助手 - 工业智能化文档分析平台",
+  "description": "一个面向工业智能化场景的文档管理与AI分析助手，支持文档上传、命名及基于Gemini的智能问答。",
+  "requestFramePermissions": []
+}
